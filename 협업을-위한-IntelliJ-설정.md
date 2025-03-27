@@ -1,6 +1,6 @@
 ## 📝 코드 스타일 적용하기
 1. `Settings(Ctrl+Alt+S)`에서 `Editor > Code Style`에 들어갑니다.
-2. `Import Scheme > IntelliJ IDEA code style XML`에서 [custom-google-style-4space-indent.xml](https://github.com/GU-99/grow-up-pms/blob/main/styleguide/custom-google-style-4space-indent.xml)을 적용시킵니다.
+2. `Import Scheme > IntelliJ IDEA code style XML`에서 [custom_google_style_4space_indent.xml](https://github.com/thornscript/websocket-chatting/blob/develop/styleguide/custom_google_style_4space_indent.xml)을 적용시킵니다.
 
 ![image](https://github.com/user-attachments/assets/b2265c26-7429-41bb-821d-deb270f8b40b)
 
